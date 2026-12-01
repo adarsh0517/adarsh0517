@@ -28,7 +28,8 @@ I'm an electronics student at IIT Madras, passionate about electronics, embedded
 - Verilog Counter and Multiplier Designs
 
 📫 **Contact**
-- Email: adarshmaurya0517@gmail.com
+- Personal Email: adarshmaurya0517@gmail.com
+- Student Email:23f3000363@es.study.iitm.ac.in
 - Location: Varanasi, India
 - GitHub: [adarsh0517](https://github.com/adarsh0517)
 
