@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Adarsh Maurya 👋
 
-<!--
-**adarsh0517/adarsh0517** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics Student | Embedded Systems | FPGA & Digital Design
 
-Here are some ideas to get you started:
+I'm an electronics student at IIT Madras, passionate about electronics, embedded systems, digital design, and hardware development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 **Education**
+- B.S. in Electronics — IIT Madras (2028)
+- B.Sc. in Physics and Chemistry — University of Lucknow (2026)
+
+💻 **Technical Skills**
+- Programming: C, Python
+- Microcontrollers: STM32, Arduino
+- Electronics: Digital Electronics
+- Hardware Design: FPGA, Verilog (learning and project work)
+
+🔧 **Areas of Interest**
+- Embedded Systems
+- FPGA & Digital Design
+- VLSI
+- Battery Management Systems
+- Electronics Hardware Development
+
+🚀 **Projects**
+- Arduino-Based Temperature-Controlled Cooling System
+- Battery Monitoring System
+- FPGA Digital Design using PYNQ-Z1
+- Verilog Counter and Multiplier Designs
+
+📫 **Contact**
+- Email: adarshmaurya0517@gmail.com
+- Location: Varanasi, India
+- GitHub: [adarsh0517](https://github.com/adarsh0517)
+
+---
+*Always learning, building, and exploring new technologies.*
