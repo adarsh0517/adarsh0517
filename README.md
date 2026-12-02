@@ -24,6 +24,7 @@ I'm an electronics student at IIT Madras, passionate about electronics, embedded
 🚀 **Projects**
 - Temperature-Controlled Cooling System
 - Battery Monitoring System
+- Load monitoring system and management
 - FPGA Digital Design using PYNQ-Z1
 - Verilog Counter and Multiplier Designs
 
