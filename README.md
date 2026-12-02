@@ -22,7 +22,7 @@ I'm an electronics student at IIT Madras, passionate about electronics, embedded
 - Electronics Hardware Development
 
 🚀 **Projects**
-- Arduino-Based Temperature-Controlled Cooling System
+- Temperature-Controlled Cooling System
 - Battery Monitoring System
 - FPGA Digital Design using PYNQ-Z1
 - Verilog Counter and Multiplier Designs
